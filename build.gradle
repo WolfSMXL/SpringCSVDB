@@ -1,0 +1,15 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.test.mdm'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-batch:2.7.18'
+    implementation 'org.postgresql:postgresql:42.2.24'
+}

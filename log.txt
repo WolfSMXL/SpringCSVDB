@@ -1,0 +1,8 @@
+2025-09-22T16:02:33.190795700 Got exception: Wrong amount, skipping 0
+2025-09-22T16:02:33.194795300 Got exception: Date in the future, skipping 1
+2025-09-22T16:03:36.539981700 Got exception: Wrong amount, skipping 0
+2025-09-22T16:03:36.544978300 Got exception: Date in the future, skipping 1
+2025-09-25T13:49:12.120851100 Got exception: Wrong amount, skipping 0
+2025-09-25T13:49:12.124850300 Got exception: Date in the future, skipping 1
+2025-09-29T13:08:56.661497100 Got exception: Wrong amount, skipping 0
+2025-09-29T13:08:56.665497900 Got exception: Date in the future, skipping 1
